@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic page information -->
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luma Lead Automation</title>
+
+    <meta
+        name="description"
+        content="A lead generation and automation workflow demonstrating form handling and CRM integration concepts."
+    >
+
+    <!-- Connect the CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================================
+         HEADER
+         ======================================== -->
+
+    <header>
+
+        <div class="logo">
+            Luma<span>Automation</span>
+        </div>
+
+        <div class="badge">
+            Workflow Demo
+        </div>
+
+    </header>
+
+
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+
+    <main>
+
+        <!-- Introduction -->
+
+        <section class="intro">
+
+            <p class="eyebrow">
+                LEAD MANAGEMENT SYSTEM
+            </p>
+
+            <h1>
+                Capture leads. Automate follow-ups. Grow faster.
+            </h1>
+
+            <p>
+                A demonstration of how a website form can collect
+                customer information and trigger an automated workflow.
+            </p>
+
+        </section>
+
+
+        <!-- ========================================
+             WORKFLOW DIAGRAM
+             ======================================== -->
+
+        <section class="workflow">
+
+            <h2>
+                How the workflow works
+            </h2>
+
+            <div class="workflow-container">
+
+                <!-- Step 1 -->
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        01
+                    </div>
+
+                    <h3>
+                        Website Form
+                    </h3>
+
+                    <p>
+                        A potential customer submits their
+                        contact information.
+                    </p>
+
+                </div>
+
+
+                <div class="arrow">
+                    →
+                </div>
+
+
+                <!-- Step 2 -->
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        02
+                    </div>
+
+                    <h3>
+                        Webhook
+                    </h3>
+
+                    <p>
+                        The form sends the lead information
+                        to an automation platform.
+                    </p>
+
+                </div>
+
+
+                <div class="arrow">
+                    →
+                </div>
+
+
+                <!-- Step 3 -->
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        03
+                    </div>
+
+                    <h3>
+                        CRM
+                    </h3>
+
+                    <p>
+                        Customer information is stored
+                        and organised.
+                    </p>
+
+                </div>
+
+
+                <div class="arrow">
+                    →
+                </div>
+
+
+                <!-- Step 4 -->
+
+                <div class="workflow-step">
+
+                    <div class="step-number">
+                        04
+                    </div>
+
+                    <h3>
+                        Notification
+                    </h3>
+
+                    <p>
+                        The business receives a notification
+                        about the new lead.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             LEAD FORM
+             ======================================== -->
+
+        <section class="lead-section">
+
+            <div class="lead-content">
+
+                <p class="eyebrow">
+                    TEST THE SYSTEM
+                </p>
+
+                <h2>
+                    Submit a test lead
+                </h2>
+
+                <p>
+                    This form demonstrates the first stage of
+                    the lead automation workflow.
+                </p>
+
+            </div>
+
+
+            <form id="leadForm">
+
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="John Smith"
+                    required
+                >
+
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="john@example.com"
+                    required
+                >
+
+
+                <label for="business">
+                    Business Name
+                </label>
+
+                <input
+                    type="text"
+                    id="business"
+                    placeholder="Your Business"
+                    required
+                >
+
+
+                <button type="submit">
+                    Submit Lead
+                </button>
+
+                <!-- JavaScript displays the result here -->
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- ========================================
+             TECHNOLOGIES
+             ======================================== -->
+
+        <section class="technologies">
+
+            <p class="eyebrow">
+                TECHNOLOGY STACK
+            </p>
+
+            <h2>
+                Tools involved in the workflow
+            </h2>
+
+            <div class="technology-grid">
+
+                <div>
+                    <strong>Website</strong>
+                    <p>HTML, CSS & JavaScript</p>
+                </div>
+
+                <div>
+                    <strong>Webhook</strong>
+                    <p>Receives lead information</p>
+                </div>
+
+                <div>
+                    <strong>Automation</strong>
+                    <p>Zapier workflow</p>
+                </div>
+
+                <div>
+                    <strong>CRM</strong>
+                    <p>Lead management system</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+
+    <footer>
+
+        <p>
+            Luma Lead Automation · Portfolio Project
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
